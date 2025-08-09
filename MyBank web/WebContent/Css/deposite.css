@@ -1,0 +1,104 @@
+/* ===== Reset & Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right top, #1f1c2c, #928dab);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+/* ===== Heading ===== */
+h1 {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px 40px;
+    border-radius: 15px;
+    font-size: 34px;
+    color: #00ffff;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 8px #000;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Form Container ===== */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+    width: 90%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ===== Input Fields ===== */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    color: #222;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 8px #00e6e6;
+}
+
+/* ===== Submit Button ===== */
+button[type="submit"],
+input[type="submit"] {
+    margin-top: 18px;
+    padding: 12px 28px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00b4db, #0083b0);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #0083b0, #00b4db);
+    transform: scale(1.05);
+}
+
+/* ===== Dashboard Button (Below Form) ===== */
+a.dashboard-btn {
+    margin-top: 30px;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 12px 30px;
+    border-radius: 10px;
+    color: #00ffff;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+a.dashboard-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #000;
+    transform: scale(1.05);
+}

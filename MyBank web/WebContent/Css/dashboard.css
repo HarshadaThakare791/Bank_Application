@@ -1,0 +1,56 @@
+/* Page Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('https://as1.ftcdn.net/v2/jpg/08/08/99/46/1000_F_808994683_OUZEZt581lOYP0H2zGRXMZKJ5g87jkjx.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    text-align: center;
+    padding-top: 60px;
+}
+
+/* Heading Style */
+h1 {
+    font-size: 36px;
+    color: #f2f2f2;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* General Button Links */
+a {
+    display: inline-block;
+    width: 250px;
+    padding: 12px 0;
+    margin: 12px auto;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: rgba(0, 123, 255, 0.7);
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+a:hover {
+    background-color: rgba(0, 123, 255, 1);
+    transform: scale(1.05);
+    box-shadow: 4px 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Special Style for Logout Button */
+a[href="index.html"] {
+    background-color: rgba(220, 53, 69, 0.8);
+    border: 2px solid #fff;
+    margin-top: 30px;
+}
+
+a[href="index.html"]:hover {
+    background-color: #dc3545;
+    color: #fff;
+    transform: scale(1.1) rotate(-1deg);
+    box-shadow: 0px 0px 15px #fff;
+}

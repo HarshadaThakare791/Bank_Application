@@ -1,0 +1,81 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-image: url('https://as1.ftcdn.net/v2/jpg/08/08/99/46/1000_F_808994683_OUZEZt581lOYP0H2zGRXMZKJ5g87jkjx.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass effect card */
+form {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 40px;
+  width: 320px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  position: absolute;
+  top: 40px;
+  color: #ffffff;
+  font-size: 36px;
+  text-shadow: 2px 2px 8px #000000;
+}
+
+label {
+  display: block;
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: left;
+}
+
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.7);
+  transition: 0.3s ease;
+}
+
+input[type="text"]:hover, input[type="password"]:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: scale(1.02);
+  box-shadow: 0 0 8px #ffffffaa;
+}
+
+input[type="submit"] {
+  margin-top: 30px;
+  width: 100%;
+  padding: 12px;
+  background-color: #005BAC;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #0077cc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 91, 172, 0.4);
+}
